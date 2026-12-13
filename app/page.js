@@ -72,6 +72,7 @@ export default function Page() {
           <div className="viewer-title">
             <span className="eyebrow" id="viewer-tour" />
             <span className="room" id="viewer-room" />
+            <span id="viewer-caption" hidden />
           </div>
           <div className="viewer-actions">
             <button className="pill-btn icon-only" id="btn-gyro" type="button" hidden aria-pressed="false" aria-label="Use motion to look around">
@@ -104,16 +105,6 @@ export default function Page() {
           <a className="btn btn-gold btn-block cta-book" data-cta="final_card">Enquire about a residence</a>
           <button className="btn btn-ghost btn-block" type="button" id="final-close">Keep exploring</button>
         </div>
-      </div>
-
-      <div className="lightbox" id="lightbox" hidden>
-        {/* src is set by main.js when the balcony view opens. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img id="lightbox-img" alt="Representative neighbourhood outlook" />
-        <p className="view-caption">Representative outlook. Actual views vary by floor and facing.</p>
-        <button className="pill-btn icon-only lightbox-close" id="lightbox-close" type="button" aria-label="Close">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
-        </button>
       </div>
 
       <div className="toast" id="toast" role="status" aria-live="polite" />

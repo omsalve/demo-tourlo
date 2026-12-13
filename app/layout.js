@@ -1,10 +1,11 @@
 import { Manrope } from 'next/font/google';
 import '../lib/demo/styles.css';
 import '../lib/demo/v2.css';
+import '../lib/demo/glass.css';
 
 const manrope = Manrope({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '500', '600', '700', '800'],
   display: 'swap',
   variable: '--font-manrope',
 });
